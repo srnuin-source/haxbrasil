@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+<title>HaxBall Desktop</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="titlebar">
+  <div class="brand"><span class="dot"></span>HaxBall <b>Desktop</b></div>
+  <div class="drag"></div>
+  <div id="mini" class="mini">—</div>
+  <button class="wb" data-w="min" title="Minimizar">&#8211;</button>
+  <button class="wb" data-w="max" title="Maximizar">&#9633;</button>
+  <button class="wb close" data-w="close" title="Fechar">&#10005;</button>
+</header>
+
+<nav id="side">
+  <button data-nav="home" title="Início" class="on">&#8962;</button>
+  <button data-nav="game" title="Jogar">&#9917;</button>
+  <button id="btnPanel" title="Configurações avançadas (F10)">&#9881;</button>
+  <button id="btnFull" title="Tela cheia (F11)">&#9974;</button>
+  <button id="btnReload" title="Recarregar jogo">&#8635;</button>
+</nav>
+
+<main id="home">
+  <section class="hero">
+    <h1>HaxBall <span>Desktop</span></h1>
+    <p>O HaxBall original em um app próprio, com tela esticada, controle de FPS e desempenho sob medida.</p>
+    <button id="play" class="cta">Jogar agora</button>
+    <div class="room">
+      <input id="roomUrl" placeholder="Colar link de sala (https://www.haxball.com/play?c=...)">
+      <button id="roomGo">Entrar</button>
+    </div>
+    <div class="stats">
+      <div><small>FPS</small><b id="sFps">—</b></div>
+      <div><small>Estabilidade</small><b id="sStab">—</b></div>
+      <div><small>CPU</small><b id="sCpu">—</b></div>
+      <div><small>RAM</small><b id="sMem">—</b></div>
+    </div>
+    <p class="hint">Atalhos: <kbd>F10</kbd> configurações &nbsp; <kbd>F11</kbd> tela cheia</p>
+  </section>
+</main>
+
+<aside id="panel">
+  <div class="phead"><h2>Configurações avançadas</h2><button id="closePanel">&#10005;</button></div>
+  <div id="restart" hidden>Algumas mudanças exigem reiniciar. <button id="relaunch">Reiniciar agora</button></div>
+  <div id="form"></div>
+  <button id="reset" class="ghost">Restaurar padrões</button>
+</aside>
+
+<div id="toast" hidden></div>
+<script src="renderer.js"></script>
+</body>
+</html>
